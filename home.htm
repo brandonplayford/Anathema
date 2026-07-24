@@ -1,0 +1,166 @@
+<html>
+<head>
+
+<title>Anathema</title>
+<link rel="stylesheet" type="text/css" href="format.css">
+
+</head>
+<body>
+
+<h1>Anathema - Victorian Gothic Metroidvania</h1>
+<img src="images/anathema.jpg" alt="Anathema Cover Art" class="center-image" style="width: 400px; height:400px;">
+
+
+
+<h2>Game Design Document: Anathema</h2>
+<p>Version: 0.1 (Concept Phase)<br>
+Genre: 32-Bit Action-Platformer / Metroidvania / Soulslike<br>
+Visual Style: High End Pixel Art (PS1/Saturn Era), Gothic Industrial<br>
+Target Audience: Fans of Symphony of the Night, Bloodborne, Blasphemous, Hollow Knight, etc.</p>
+
+
+
+<h2>1. Executive Summary</h2>
+
+<h3>High Concept</h3>
+<p>Symphony of the Night meets Bloodborne. A shunned demon hunter with a clockwork arm fights through a multi layered industrial city to dismantle the Reverant Order, a church run government that rules with an iron fist.</p>
+
+<h3>The Hook</h3>
+<p>The player doesn't just kill demons, they absorb them. They must balance using Profane Ash to level up The Heretic's cursed body or power the ancient machinery required to traverse the city.</p>
+
+<h3>Unique Selling Point</h3>
+<p>The Sinner’s Gauntlet - a weapon that seamlessly blends melee (Claw), ranged (Gun), and traversal (Recoil/Grapple) without menu swapping.</p>
+
+
+
+<h2>2. Core Gameplay Loop</h2>
+
+<h3>The Cycle</h3>
+<p>*Explore: Traverse the expansive city of Cineris using platforming and Gauntlet abilities.<br>
+*Combat: Defeat enemies to absorb Profane Ash.<br>
+*Spend: Return to the Clock Tower Hub to bank Ash for stats (Risk/Reward) or spend Ash in the field to unlock shortcuts/elevators.<br>
+*Gate: Defeat a Boss, gain a Gauntlet upgrade, access a previously locked area.</p>
+
+<h3>Movement Physics</h3>
+<p>*Feel: Heavy but responsive. No floaty jumps.<br>
+*Recoil Mechanic: Firing the Gauntlet Gun while airborne pushes the character backward/upward, allowing for skill based movement (e.g., shooting down to double jump).</p>
+
+
+
+<h2>3. The World</h2>
+
+<h3>Layout & Traversal</h3>
+<p>*Structure: Interconnected city sprawl, not a confusing maze.<br>
+*The Hub: The Saint's Dial Clock Tower. Safe zone.<br>
+*Fast Travel: The Pneumatic Veins. Physical travel via tube system, unlocked per district.<br>
+*Map System: The Voidwalker’s Scroll. Magic ink that burns the map onto parchment as you explore.</p>
+
+<h3>Biome Progression (Draft)</h3>
+<p><a href="zones/prologue.htm">*Prologue: The Deliverance Engine</a><br>
+*Zone: Iconoclast District (Mud, Poverty, Wood)<br>
+*Zone: Sanctum Wall (Requires: Pneumatic Spur)<br>
+*Zone: Industrial District (Fire, Metal, Steam)<br>
+*Zone: The Saint's Dial
+*Zone: Foundry<br>
+*Zone: Gilded Quarter (Marble, Velvet, Vampires)<br>
+*Zone: Baron Vane’s Palace (Granite, Purple Carpets, Blood)<br>
+*Zone: Heaven's Gate Cathedral (Vertical, Light, Glass)</p>
+
+
+
+<h2>4. Character: The Heretic</h2>
+<img src="images/heretic.jpg" alt="The Heretic" class="center-image" style="width: 800px; height:400px;">
+
+<h3>The Sinner's Gauntlet (Weapons)</h3>
+
+<h4>-Mode A: The Claw (Melee)</h4>
+<p>*Visual: Purple spectral talons.<br>
+*Feel: Fast, high DPS, short range.</p>
+
+<h4>-Mode B: The Gun (Ranged - Unlockable)</h4>
+<p>*Visual: Heavy clockwork barrel lock in.<br>
+*Feel: Slow, heavy recoil, uses heat.</p>
+
+<h4>-Mode C: The Glaive (Crowd Control - Unlockable)</h4>
+<p>*Visual: Wide sweeping arc of energy.<br>
+*Feel: Slow, knocks enemies back, medium range.</p>
+
+<h3>Stats</h3>
+<p>*Constitution: HP.<br>
+*Heat Capacity: Max heat before Gauntlet Gun cooldown.<br>
+*Venting: Cooldown speed for the Gauntlet Gun.<br>
+*Corruption: Damage output (but lowers defense?).</p>
+
+<h3>Profane Ash</h3>
+<p></p>
+
+
+
+<h2>5. Enemies & Bestiary</h2>
+
+<h3>Design Philosophy</h3>
+<p>*Telegraphs: Enemies must have audio/visual cues before attacking (e.g., Cardinal Vane's "Smug Smile").<br>
+*Visuals: Enemies dissolve into purple dithering when killed.</p>
+
+<h3>Boss Roster</h3>
+<p>*The Defiled Berserker - The Deliverance Engine: Massive armored demon.<br>
+*Warden Krell: (Slums) - Uses a Pneumatic Pile-Driver. Drops The Mason’s Spur.<br>
+*Malphas: (Wall Top) - Flying Seraph.<br>
+*Cardinal Vane: (Gilded Quarter) - Fencer/Vampire. Drops The Blood-Glass Lens.<br>
+*Simulacrum: (The Mirror Trap) - The player’s dark reflection.<br>
+*Grand Pontiff Aurelius: (Final Boss) - The False Angel.</p>
+
+
+
+<h2>6. Mechanics & Systems</h2>
+
+<h3>Healing System</h3>
+<p>*Object: Infernal Phylactery.<br>
+*Appearance: A small black oil lantern with a purple fire glowing within. Within are the souls of demons.<br>
+*Recovery: On use, The Heretic holds out the Sinner's Gauntlet and pulls the flame into his Sinner's Gauntlet, healing him but leaving him vulnerable for 1 second. Upon usage of the final charge, the flame is extinguished.<br>
+*Recharge: When interacting with the Black Mirror</p>
+
+<h3>Death System</h3>
+<p>*Visual: The Gauntlet overheats, turning the Heretic into an Ash Statue.<br>
+*Recovery: Must return to the statue to reclaim lost Ash.</p>
+
+<h3>Save System</h3>
+<p>*Object: A covered Black Mirror.<br>
+*Early Game Visual: Normal reflection.<br>
+*Mid Game Visual: Reflection is smiling/healthier than you.<br>
+*Late Game Visual: Reflection is a demon (The Simulacrum).</p>
+
+<h3>Traversal</h3>
+
+<h4>The Bloodglass Lens</h4>
+<p>*Mechanic: Toggleable vision mode.<br>
+*Effect: Turns the world monochrome; reveals "Spirit Platforms" and hidden lore.</p>
+
+
+
+<h2>7. Narrative & Lore</h2>
+
+<h3>Premise</h3>
+<p>The Church purifies demons by burning them; The Heretic absorbs them. The Church is actually feeding humanity to a cosmic entity (The Angel) to sustain it.</p>
+
+<h3>Tone</h3>
+<p>"Void Gothic." Desperate, industrial, blasphemous.</p>
+
+<h3>Potential Endings</h3>
+<p>*Lord of Ash: Rule the city.<br>
+*The Martyr: Absorb the Angel and die.<br>
+*The Wanderer: Destroy the throne, walk away powerless.<br>
+*The Cliffhanger: Touch the Golden Light -> Sequel setup.</p>
+
+
+
+<h2>8. To Do List</h2>
+
+<h3>Assets</h3>
+<p>*Music: Tracks needed for Slums (Bass heavy), Hub (Acoustic/Gears), Vampire Ball (Harpsichord).<br>
+*SFX: Gauntlet Idle (Heartbeat), Gun Fire (Pneumatic Thud), Map Reveal (Sizzling Ink).<br>
+*UI: Health Bar (Red), Ash Meter (Purple), Map Screen.</p>
+
+
+
+</body>
